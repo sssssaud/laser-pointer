@@ -1,0 +1,21 @@
+# build output (arduino-cli --output-dir)
+build/
+
+# secrets (none today; keep it that way)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
