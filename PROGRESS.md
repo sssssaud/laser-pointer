@@ -26,3 +26,18 @@ Last updated: 2026-11-04
 
 ## Next
 Fix power (issue 1) → laser cutoff test → servo direction check → Phase 6.
+
+## Demo 2026-12-09: checklist
+**Get today:** 470–1000 µF 16V electrolytic capacitor · 2A phone charger · 2nd USB cable (same socket type as the
+boards) · power bank (for a wireless ring) · tape / rubber band to strap the ring to a finger.
+
+**Power for the demo**
+- Base (Nano + 2 servos + laser + HC-05): 2A charger → Nano USB. Capacitor: + leg to servo 5V, striped − to GND.
+- Ring: power bank → USB → FT232RL (jumper 5V) → Pro Mini VCC/GND. Fallback: 2 long wires from the base 5V/GND.
+
+**Test tonight:** ring still 2 s at power-on → laser on, servos centred → tilt both ways (servo direction right?)
+→ run 5 min without a reset → switch the ring off: laser off within 0.5 s → mount laser straight ahead
+→ **record a video of it working** (plan B).
+
+**On stage:** base on, ring on and still for 2 s, wait ~10 s for both HC-05s to double-blink, tilt the hand,
+then switch the ring off to show the laser safety cutoff. Never aim the laser at people.
